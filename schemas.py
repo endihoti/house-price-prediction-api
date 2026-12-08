@@ -3,7 +3,7 @@ from pydantic import BaseModel, Field
 
 
 class HouseFeatures(BaseModel):
-    """Input schema for house features (verify field names against your starter model_metadata.json)"""
+    """Input features for one California block group (same order as the training data)."""
     MedInc: float = Field(..., gt=0, description="Median income in block group")
     HouseAge: float = Field(..., ge=0, description="Median house age in block group")
     AveRooms: float = Field(..., gt=0, description="Average number of rooms per household")
@@ -12,7 +12,6 @@ class HouseFeatures(BaseModel):
     AveOccup: float = Field(..., gt=0, description="Average number of household members")
     Latitude: float = Field(..., ge=-90, le=90, description="Block group latitude")
     Longitude: float = Field(..., ge=-180, le=180, description="Block group longitude")
-    # Add/adjust remaining features to match the 13 features in your starter file
 
 
 class PredictionResponse(BaseModel):

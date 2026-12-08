@@ -1,0 +1,19 @@
+{
+  "model_type": "HistGradientBoostingRegressor",
+  "version": "1.0.0",
+  "features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "training_date": "2026-12-08",
+  "rmse": 45406.82,
+  "mae": 30153.97,
+  "r2": 0.8427,
+  "description": "Gradient boosting model predicting median house value (USD) for California block groups."
+}
